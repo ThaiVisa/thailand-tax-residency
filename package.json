@@ -1,0 +1,47 @@
+{
+  "name": "thailand-tax-residency",
+  "version": "1.0.0",
+  "description": "Zero-dependency Thailand 180-day tax residency day counter (Revenue Code Section 41) with inclusive stay deduplication and cross-year splitting.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "types": "./index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./src/index.mjs"
+    }
+  },
+  "files": [
+    "src/",
+    "index.d.ts",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "keywords": [
+    "thailand",
+    "tax-residency",
+    "180-days",
+    "revenue-code",
+    "expat",
+    "digital-nomad",
+    "calendar",
+    "typescript",
+    "zero-dependencies"
+  ],
+  "homepage": "https://thaivisa.net/tools/tax-residency/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ThaiVisa/thailand-tax-residency.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ThaiVisa/thailand-tax-residency/issues"
+  },
+  "author": "ThaiVisa.net (https://thaivisa.net/)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
