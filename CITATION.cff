@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+title: "Thailand Tax Residency 180-Day Counter (Revenue Code Section 41)"
+message: "If you use this library in your tax planning tool or guide, please cite it as below."
+type: software
+authors:
+  - name: "ThaiVisa.net"
+    website: "https://thaivisa.net/"
+repository-code: "https://github.com/ThaiVisa/thailand-tax-residency"
+url: "https://thaivisa.net/tools/tax-residency/"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-26"
+keywords:
+  - thailand
+  - tax-residency
+  - 180-days
