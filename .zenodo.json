@@ -1,0 +1,27 @@
+{
+  "title": "Thailand Tax Residency Day Counter (180-Day Threshold, Revenue Code Section 41)",
+  "upload_type": "software",
+  "description": "<p>Zero-dependency ES Modules and TypeScript day counter for Thailand's 180-day calendar-year tax residency threshold under Revenue Code Section 41, with inclusive arrival/departure counting, automatic overlap deduplication, cross-year clipping, and exact threshold-date detection.</p><p>Maintained by <a href=\"https://thaivisa.net/tools/tax-residency/\">ThaiVisa.net</a>.</p>",
+  "creators": [
+    {
+      "name": "ThaiVisa.net",
+      "affiliation": "ThaiVisa.net"
+    }
+  ],
+  "license": "MIT",
+  "keywords": [
+    "Thailand",
+    "tax residency",
+    "180 days",
+    "Revenue Code Section 41",
+    "digital nomad",
+    "TypeScript"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://thaivisa.net/tools/tax-residency/",
+      "relation": "isSupplementTo",
+      "resource_type": "software"
+    }
+  ]
+}
